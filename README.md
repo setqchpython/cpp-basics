@@ -6,3 +6,4 @@
 |---|---|---|
 | 01 | Структура программы и переменные. Ягодный лимонад | [Код](homework/01-structure-variables/main.cpp) · [Отчёт](homework/01-structure-variables/report.md) |
 | 27.12 | Динамические массивы, векторы и итераторы | [Четыре задания](homework/arrays-iterators) |
+| 28.12 | Контейнеры STL | [Пять программ](homework/stl) |
