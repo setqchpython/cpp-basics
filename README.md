@@ -5,3 +5,4 @@
 | Работа | Тема | Материалы |
 |---|---|---|
 | 01 | Структура программы и переменные. Ягодный лимонад | [Код](homework/01-structure-variables/main.cpp) · [Отчёт](homework/01-structure-variables/report.md) |
+| 27.12 | Динамические массивы, векторы и итераторы | [Четыре задания](homework/arrays-iterators) |
